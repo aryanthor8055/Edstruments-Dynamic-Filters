@@ -48,18 +48,18 @@ The application follows a modular architecture with clear separation of concerns
 
 ```
 src/
-├── components/          # React components
-│   ├── FilterBuilder.tsx    # Main filter container
-│   ├── FilterRow.tsx        # Individual filter row
-│   ├── ValueInput.tsx       # Dynamic input component
-│   └── DataTable.tsx        # Data table with sorting
-├── data/               # Data and configurations
-│   ├── fieldDefinitions.ts  # Field type definitions
-│   └── sampleData.ts        # Sample employee data (50+ records)
-├── types/              # TypeScript type definitions
+├── components/         
+│   ├── FilterBuilder.tsx    
+│   ├── FilterRow.tsx      
+│   ├── ValueInput.tsx      
+│   └── DataTable.tsx        
+├── data/              
+│   ├── fieldDefinitions.ts 
+│   └── sampleData.ts       
+├── types/              
 │   └── index.ts
-└── utils/              # Utility functions
-    └── filterUtils.ts      # Filtering logic
+└── utils/             
+    └── filterUtils.ts    
 ```
 
 ## Getting Started
